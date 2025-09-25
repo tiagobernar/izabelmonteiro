@@ -1,0 +1,24 @@
+[
+    {
+      "titulo": "Xilogravura A",
+      "descricao": "Descrição curta da xilogravura.",
+      "preco": "250,00",
+      "imagem": "img/imagem1.jpg",
+      "link": "https://www.mercadopago.com.br/checkout/v1/redirect?pref_id=SEU_LINK_DE_PAGAMENTO1"
+    },
+    {
+      "titulo": "Xilogravura B",
+      "descricao": "Peça em edição limitada.",
+      "preco": "300,00",
+      "imagem": "img/imagem2.jpg",
+      "link": "https://www.mercadopago.com.br/checkout/v1/redirect?pref_id=SEU_LINK_DE_PAGAMENTO2"
+    },
+    {
+      "titulo": "Xilogravura C",
+      "descricao": "Arte exclusiva, ideal para colecionadores.",
+      "preco": "180,00",
+      "imagem": "img/imagem3.jpg",
+      "link": "https://www.mercadopago.com.br/checkout/v1/redirect?pref_id=SEU_LINK_DE_PAGAMENTO3"
+    }
+  ]
+  
